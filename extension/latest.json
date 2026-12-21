@@ -1,6 +1,6 @@
 {
-  "version": "0.5.8",
-  "zip": "live-label-0.5.8.zip",
-  "sha256": "caba8119f25575f1b6e8b8827192483f07b47846a1a6db4eaec68d62baebedac",
-  "notes": "Actual-size preview, new app icon, closable update bar."
+  "version": "0.5.9",
+  "zip": "live-label-0.5.9.zip",
+  "sha256": "8b3eb867e814337af3bae9a30d43d7a899127194b54bef70e9e427a2385eada3",
+  "notes": "Bigger icon in Chrome's toolbar and tabs."
 }
