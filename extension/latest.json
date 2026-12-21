@@ -1,6 +1,6 @@
 {
-  "version": "0.5.10",
-  "zip": "live-label-0.5.10.zip",
-  "sha256": "e37520f1c8e3b60b7ad2ecbffdb5e60c21a60298df54ead3d396e483aa14ec11",
-  "notes": "Tab icon and Settings logo now line up with the title."
+  "version": "0.5.11",
+  "zip": "live-label-0.5.11.zip",
+  "sha256": "1111c8e09f0f113917ab4c456d208e89c239e00c0e4fe3cbf50368f5adb75268",
+  "notes": "Settings and the side panel link to the new website for buying labels."
 }
