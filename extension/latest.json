@@ -1,6 +1,6 @@
 {
-  "version": "0.5.5",
-  "zip": "live-label-0.5.5.zip",
-  "sha256": "dc4ccb3700cd5e4500ee941595e51ceace7dda41833ec4d56bb767820feed015",
-  "notes": "Every label counts, reprints too. Logo preview shows exactly what prints."
+  "version": "0.5.6",
+  "zip": "live-label-0.5.6.zip",
+  "sha256": "4b99bbc42ef01fc2ffdcba9b01253689d80726da04562ff4f14d78f86b2ca2c0",
+  "notes": "Settings reopens after updating. Sharper label preview."
 }
