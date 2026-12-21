@@ -1,6 +1,6 @@
 {
-  "version": "0.5.6",
-  "zip": "live-label-0.5.6.zip",
-  "sha256": "4b99bbc42ef01fc2ffdcba9b01253689d80726da04562ff4f14d78f86b2ca2c0",
-  "notes": "Settings reopens after updating. Sharper label preview."
+  "version": "0.5.7",
+  "zip": "live-label-0.5.7.zip",
+  "sha256": "c19bbdac11dc5714f9bf8ea03617cedf07ffe41986d48ffda6858a98774331e3",
+  "notes": "Settings comes back after updating. Cleaner logo. Sample buyer Cool_Customer."
 }
