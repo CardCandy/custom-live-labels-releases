@@ -1,6 +1,6 @@
 {
-  "version": "0.5.9",
-  "zip": "live-label-0.5.9.zip",
-  "sha256": "8b3eb867e814337af3bae9a30d43d7a899127194b54bef70e9e427a2385eada3",
-  "notes": "Bigger icon in Chrome's toolbar and tabs."
+  "version": "0.5.10",
+  "zip": "live-label-0.5.10.zip",
+  "sha256": "e37520f1c8e3b60b7ad2ecbffdb5e60c21a60298df54ead3d396e483aa14ec11",
+  "notes": "Tab icon and Settings logo now line up with the title."
 }
