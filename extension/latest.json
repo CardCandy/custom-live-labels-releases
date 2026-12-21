@@ -1,6 +1,6 @@
 {
-  "version": "0.5.7",
-  "zip": "live-label-0.5.7.zip",
-  "sha256": "c19bbdac11dc5714f9bf8ea03617cedf07ffe41986d48ffda6858a98774331e3",
-  "notes": "Settings comes back after updating. Cleaner logo. Sample buyer Cool_Customer."
+  "version": "0.5.8",
+  "zip": "live-label-0.5.8.zip",
+  "sha256": "caba8119f25575f1b6e8b8827192483f07b47846a1a6db4eaec68d62baebedac",
+  "notes": "Actual-size preview, new app icon, closable update bar."
 }
