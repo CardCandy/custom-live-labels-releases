@@ -1,6 +1,6 @@
 {
-  "version": "0.5.4",
-  "zip": "live-label-0.5.4.zip",
-  "sha256": "15d47abe8c00bf89271dab300babec23bd75ad25560b643a5bbf730aac3d7980",
-  "notes": "Revenue counts quantity; Check for updates button; privacy fixes."
+  "version": "0.5.5",
+  "zip": "live-label-0.5.5.zip",
+  "sha256": "dc4ccb3700cd5e4500ee941595e51ceace7dda41833ec4d56bb767820feed015",
+  "notes": "Every label counts, reprints too. Logo preview shows exactly what prints."
 }
