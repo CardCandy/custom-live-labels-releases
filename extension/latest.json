@@ -1,6 +1,6 @@
 {
-  "version": "0.6.6",
-  "zip": "live-label-0.6.6.zip",
-  "sha256": "9d9fc9032f8f29eacf5b538527a651533f891547f069b3c730e33496c5c3ce51",
-  "notes": "The logo in Settings opens our website"
+  "version": "0.6.7",
+  "zip": "live-label-0.6.7.zip",
+  "sha256": "1274b14b9854fe100d2cfb4b747abe0ae2b4ebe4836a7d6df45bfb705b93c46e",
+  "notes": "A short screen says what the app reads and asks you to agree, once"
 }
