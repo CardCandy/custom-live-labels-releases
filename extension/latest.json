@@ -1,6 +1,6 @@
 {
-  "version": "0.6.8",
-  "zip": "live-label-0.6.8.zip",
-  "sha256": "6c9216df6f574f764dbe299305e387659fb052fac416fac974ed994c70f07110",
-  "notes": "The Print Helper now downloads from our website"
+  "version": "0.6.9",
+  "zip": "live-label-0.6.9.zip",
+  "sha256": "82981913406dbc3d66f63bc7ed06c34693cd1c65ba6dfc674038b049fedca861",
+  "notes": "Test print shows everything in your design, the giveaway word too"
 }
