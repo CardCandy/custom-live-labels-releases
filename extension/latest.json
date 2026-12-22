@@ -1,6 +1,6 @@
 {
-  "version": "0.6.5",
-  "zip": "live-label-0.6.5.zip",
-  "sha256": "7d19a018e93c34baab01f73dc2df4d1173fc4856039b07aaffd318492a8e1ad5",
-  "notes": "Auction number: only when the site itself gives one, never counted"
+  "version": "0.6.6",
+  "zip": "live-label-0.6.6.zip",
+  "sha256": "9d9fc9032f8f29eacf5b538527a651533f891547f069b3c730e33496c5c3ce51",
+  "notes": "The logo in Settings opens our website"
 }
