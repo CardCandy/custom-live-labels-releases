@@ -1,6 +1,6 @@
 {
-  "version": "0.6.2",
-  "zip": "live-label-0.6.2.zip",
-  "sha256": "5d54967f0d1d00d7b742506cc925cc897bc9da0fa704f932609debb06b81efc2",
-  "notes": "Main buttons are now blue, like the website"
+  "version": "0.6.3",
+  "zip": "live-label-0.6.3.zip",
+  "sha256": "4376d4951f689e66775a5962ccb9f1d75f622de62f974b7293a4ad6363353c98",
+  "notes": "New look: only the label is white, blue instead of green, simpler side panel"
 }
