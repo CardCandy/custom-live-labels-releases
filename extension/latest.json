@@ -1,6 +1,6 @@
 {
-  "version": "0.6.4",
-  "zip": "live-label-0.6.4.zip",
-  "sha256": "19ba6ce91d06b227f482a069516f12e5ca0a839cba1d78512b28a0369dc02433",
-  "notes": "Auction number on labels; the GIVEAWAY word stays in the preview"
+  "version": "0.6.5",
+  "zip": "live-label-0.6.5.zip",
+  "sha256": "7d19a018e93c34baab01f73dc2df4d1173fc4856039b07aaffd318492a8e1ad5",
+  "notes": "Auction number: only when the site itself gives one, never counted"
 }
