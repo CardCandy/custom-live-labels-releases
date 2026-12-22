@@ -1,6 +1,6 @@
 {
-  "version": "0.5.11",
-  "zip": "live-label-0.5.11.zip",
-  "sha256": "1111c8e09f0f113917ab4c456d208e89c239e00c0e4fe3cbf50368f5adb75268",
-  "notes": "Settings and the side panel link to the new website for buying labels."
+  "version": "0.6.0",
+  "zip": "live-label-0.6.0.zip",
+  "sha256": "0ccf01bb23ac1bd9e8d8aaa850d0273e5438cf4ed23916665406000697ab6a0a",
+  "notes": "Whatnot: auctions, Buy It Now and giveaways print from the show page. New: backup file, how to report problems."
 }
