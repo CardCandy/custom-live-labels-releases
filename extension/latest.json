@@ -1,6 +1,6 @@
 {
-  "version": "0.6.9",
-  "zip": "live-label-0.6.9.zip",
-  "sha256": "82981913406dbc3d66f63bc7ed06c34693cd1c65ba6dfc674038b049fedca861",
-  "notes": "Test print shows everything in your design, the giveaway word too"
+  "version": "0.6.10",
+  "zip": "live-label-0.6.10.zip",
+  "sha256": "d48825c701b93a8ea73167b39f00639baad067b328be2e2443ba37270ae28fe7",
+  "notes": "The Chrome print dialog now opens from the side panel"
 }
