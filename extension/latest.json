@@ -1,6 +1,6 @@
 {
-  "version": "0.6.1",
-  "zip": "live-label-0.6.1.zip",
-  "sha256": "d80158deace424d344c71de52a8b2e309081f6eb9246227fdba562101a2125d8",
-  "notes": "New: always print the word GIVEAWAY on giveaways (Settings, Label designer)."
+  "version": "0.6.2",
+  "zip": "live-label-0.6.2.zip",
+  "sha256": "5d54967f0d1d00d7b742506cc925cc897bc9da0fa704f932609debb06b81efc2",
+  "notes": "Main buttons are now blue, like the website"
 }
