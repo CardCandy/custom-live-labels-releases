@@ -1,6 +1,6 @@
 {
-  "version": "0.6.7",
-  "zip": "live-label-0.6.7.zip",
-  "sha256": "1274b14b9854fe100d2cfb4b747abe0ae2b4ebe4836a7d6df45bfb705b93c46e",
-  "notes": "A short screen says what the app reads and asks you to agree, once"
+  "version": "0.6.8",
+  "zip": "live-label-0.6.8.zip",
+  "sha256": "6c9216df6f574f764dbe299305e387659fb052fac416fac974ed994c70f07110",
+  "notes": "The Print Helper now downloads from our website"
 }
